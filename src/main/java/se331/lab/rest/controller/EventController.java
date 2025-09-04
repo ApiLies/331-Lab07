@@ -1,6 +1,9 @@
 package se331.lab.rest.controller;
 
+import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
 import se331.lab.entity.Event;
 
 import jakarta.annotation.PostConstruct;
@@ -86,4 +89,9 @@ public class EventController {
                 .organizer("Brody Kill")
                 .build());
     }
+    @GetMapping("events")
+    public ResponseEntity<?> getEventLists(){
+        return ResponseEntity.ok(eventList);
+    }    
 }
+
