@@ -1,4 +1,4 @@
-package se331.rest.controller;
+package se331.lab.rest.controller;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.server.ResponseStatusException;
 
 import jakarta.annotation.PostConstruct;
-import se331.rest.entity.Event;
+import se331.lab.rest.entity.Event;
 
 import java.util.ArrayList;
 import java.util.List;
