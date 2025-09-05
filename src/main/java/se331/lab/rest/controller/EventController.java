@@ -13,7 +13,9 @@ import se331.lab.entity.Event;
 import jakarta.annotation.PostConstruct;
 import java.util.ArrayList;
 import java.util.List;
+import org.springframework.web.bind.annotation.CrossOrigin;
 
+@CrossOrigin(origins = "http://localhost:5173")
 @Controller
 public class EventController {
     List<Event> eventList;
