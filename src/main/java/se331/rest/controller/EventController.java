@@ -1,4 +1,4 @@
-package se331.lab.rest.controller;
+package se331.rest.controller;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -8,12 +8,14 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.server.ResponseStatusException;
 
-import se331.lab.entity.Event;
-
 import jakarta.annotation.PostConstruct;
+import se331.rest.entity.Event;
+
 import java.util.ArrayList;
 import java.util.List;
 import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.http.HttpHeaders;
+
 
 @CrossOrigin(origins = "http://localhost:5173")
 @Controller
@@ -103,13 +105,18 @@ public class EventController {
                 page = page == null?1:page;
                 Integer firstIndex = (page-1)*perPage;
                 List<Event> output = new ArrayList<>();
+                HttpHeaders responseHeader = new HttpHeaders();
+                responseHeader.set("x-total-count",
+                String.valueOf(eventList.size()));
                 try{
                         for(int i = firstIndex; i < firstIndex + perPage; i++){
                                 output.add(eventList.get(i));
                         }
-                        return ResponseEntity.ok(output);                        
+                        return new
+                                ResponseEntity<>(output,responseHeader,HttpStatus.OK);                      
                 } catch (IndexOutOfBoundsException ex){
-                        return ResponseEntity.ok(output);
+                        return new
+                                ResponseEntity<>(output, responseHeader,HttpStatus.OK);
                 }
     }
     
