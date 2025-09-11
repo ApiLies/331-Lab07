@@ -4,11 +4,12 @@ import org.springframework.stereotype.Repository;
 
 import jakarta.annotation.PostConstruct;
 import se331.lab.entity.Event;
-
+import org.springframework.context.annotation.Profile;
 import java.util.ArrayList;
 import java.util.List;
 
 @Repository
+@Profile("manual")
 public class EventDaoImpl implements EventDao {
     List<Event> eventList;
 

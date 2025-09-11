@@ -4,12 +4,13 @@ import org.springframework.stereotype.Repository;
 import lombok.RequiredArgsConstructor;
 import se331.lab.entity.Event;
 import se331.lab.repository.EventRepository;
-
+import org.springframework.context.annotation.Profile;
 import java.util.List;
 
 
 @Repository
 @RequiredArgsConstructor
+@Profile("db")
 public class EventDaoDbImpl implements EventDao {
     final EventRepository eventRepository;
     @Override
