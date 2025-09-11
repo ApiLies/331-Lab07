@@ -4,8 +4,9 @@ import org.springframework.stereotype.Service;
 
 import lombok.RequiredArgsConstructor;
 import se331.lab.dao.EventDao;
-import java.util.List;
 import se331.lab.entity.Event;
+
+import java.util.List;
 
 @Service
 @RequiredArgsConstructor

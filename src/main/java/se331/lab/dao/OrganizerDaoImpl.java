@@ -1,8 +1,9 @@
 package se331.lab.dao;
 
 import jakarta.annotation.PostConstruct;
-import org.springframework.stereotype.Repository;
 import se331.lab.entity.Organizer;
+
+import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;
 import java.util.List;

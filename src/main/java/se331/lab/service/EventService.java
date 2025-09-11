@@ -1,6 +1,7 @@
 package se331.lab.service;
-import se331.lab.entity.Event;
 import java.util.List;
+
+import se331.lab.entity.Event;
 
 public interface EventService {
     Integer getEventSize();

@@ -1,9 +1,10 @@
 package se331.lab.service;
 
 import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Service;
 import se331.lab.dao.OrganizerDao;
 import se331.lab.entity.Organizer;
+
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 

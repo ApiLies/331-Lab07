@@ -3,10 +3,10 @@ package se331.lab.dao;
 import org.springframework.stereotype.Repository;
 
 import jakarta.annotation.PostConstruct;
+import se331.lab.entity.Event;
 
 import java.util.ArrayList;
 import java.util.List;
-import se331.lab.entity.Event;
 
 @Repository
 public class EventDaoImpl implements EventDao {

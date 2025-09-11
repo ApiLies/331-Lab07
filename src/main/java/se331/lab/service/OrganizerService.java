@@ -1,7 +1,8 @@
 package se331.lab.service;
 
-import se331.lab.entity.Organizer;
 import java.util.List;
+
+import se331.lab.entity.Organizer;
 
 public interface OrganizerService {
     Integer getOrganizerSize();
