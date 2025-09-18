@@ -6,5 +6,6 @@ import se331.lab.entity.Event;
 public interface EventDao {
     Page<Event> getEvents(Integer pageSize, Integer page);
     Event getEvent(Long id);
+    Event save(Event event);
     Integer getEventSize();
 }
