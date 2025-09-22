@@ -44,5 +44,12 @@ public class OrganizerController {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Organizer with given id is not found");
         }
     }
+
+    @PostMapping("/organizers")
+    public ResponseEntity<?> addOrganizer(@RequestBody Organizer organizer) {
+        Organizer output = organizerService.save(organizer);
+        return ResponseEntity.ok(output);
+    }
+
 }
 // http://localhost:8080/organizers?_page=1&_limit=2
